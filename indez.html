@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нэвтрэх</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        /* Бүдэг шил шиг хайрцаг */
+        form {
+            width: 90%;
+            max-width: 340px;
+            box-sizing: border-box;
+            padding: 40px 32px;
+            text-align: center;
+            color: white;
+            background: rgba(40, 18, 8, 0.55);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 179, 71, 0.4);
+            border-radius: 24px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+        h1 {
+            margin: 0;
+            font-family: 'Lobster', cursive;
+            font-weight: 400;
+            font-size: 28px;
+            white-space: nowrap;
+            color: #ffb347;
+        }
+        p {
+            margin: 8px 0 24px;
+            opacity: 0.8;
+        }
+        input, button {
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 14px;
+            padding: 13px 20px;
+            border-radius: 30px;
+            border: 2px solid transparent;
+            font: inherit;
+        }
+        input:focus {
+            outline: none;
+            border-color: #ffb347;
+        }
+        button {
+            margin-top: 6px;
+            background: #ffb347;
+            color: #3b1c0a;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover {
+            background: #ff9a1f;
+            transform: translateY(-2px);
+        }
+        a {
+            color: white;
+            font-size: 14px;
+        }
+
+        a:hover {
+            color: #ffb347;
+        }
+
+        /* Нэвтрэх / Бүртгүүлэх сонголт */
+        .songolt {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .songolt button {
+            margin: 0;
+            padding: 9px;
+            background: transparent;
+            color: white;
+            border-color: #ffb347;
+        }
+
+        .songolt button.idevhtei {
+            background: #ffb347;
+            color: #3b1c0a;
+        }
+
+        #davtah[hidden] {
+            display: none;
+        }
+
+        #medegdel {
+            min-height: 20px;
+            margin: 0 0 12px;
+            font-size: 14px;
+            opacity: 1;
+            color: #ffd9a0;
+        }
+    </style>
+</head>
+<body>
+    <video src="coffe.mp4" autoplay muted loop playsinline></video>
+    <form id="form">
+        <h1>Тэмүүжин кофе шоп</h1>
+        <p>Тавтай морил</p>
+        <div class="songolt">
+            <button type="button" id="nevtrehTov" class="idevhtei">Нэвтрэх</button>
+            <button type="button" id="burtgelTov">Бүртгүүлэх</button>
+        </div>
+        <input type="text" id="ner" placeholder="Нэвтрэх нэр" aria-label="Нэвтрэх нэр" required minlength="3">
+        <input type="password" id="nuutsUg" placeholder="Нууц үг" aria-label="Нууц үг" required minlength="6">
+        <input type="password" id="davtah" placeholder="Нууц үг давтах" aria-label="Нууц үг давтах" hidden>
+        <button id="ilgeeh">Нэвтрэх</button>
+        <p id="medegdel" role="status"></p>
+        <a href="index.html">Нүүр хуудас руу буцах</a>
+    </form>
+    <script>
+        var burtgel = false;
+
+        function songoh(shine) {
+            burtgel = shine;
+            davtah.hidden = !shine;
+            davtah.required = shine;
+            nuutsUg.minLength = shine ? 8 : 6;
+            ilgeeh.textContent = shine ? 'Бүртгүүлэх' : 'Нэвтрэх';
+            burtgelTov.className = shine ? 'idevhtei' : '';
+            nevtrehTov.className = shine ? '' : 'idevhtei';
+            medegdel.textContent = '';
+        }
+
+        nevtrehTov.onclick = function () { songoh(false); };
+        burtgelTov.onclick = function () { songoh(true); };
+
+        async function hesh(text) {
+            var data = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+            return Array.from(new Uint8Array(data)).join('.');
+        }
+
+        form.onsubmit = async function (e) {
+            e.preventDefault();
+            try {
+                var tulhuur = 'hereglegch:' + ner.value.trim();
+                var kod = await hesh(nuutsUg.value);
+
+                if (burtgel) {
+                    if (ner.value.trim().length < 3) {
+                        medegdel.textContent = 'Нэр 3-аас дээш тэмдэгттэй байх ёстой';
+                    } else if (nuutsUg.value.length < 8) {
+                        medegdel.textContent = 'Нууц үг 8-аас дээш тэмдэгттэй байх ёстой';
+                    } else if (nuutsUg.value !== davtah.value) {
+                        medegdel.textContent = 'Нууц үг таарахгүй байна';
+                    } else if (localStorage.getItem(tulhuur)) {
+                        medegdel.textContent = 'Энэ нэр бүртгэлтэй байна';
+                    } else {
+                        localStorage.setItem(tulhuur, kod);
+                        songoh(false);
+                        nuutsUg.value = davtah.value = '';
+                        medegdel.textContent = 'Бүртгэл амжилттай. Одоо нэвтэрнэ үү';
+                    }
+                } else if (localStorage.getItem(tulhuur) === kod) {
+                    location.href = 'index.html';
+                } else {
+                    medegdel.textContent = 'Нэр эсвэл нууц үг буруу байна';
+                }
+            } catch (aldaa) {
+                medegdel.textContent = 'Энэ браузер дээр ажиллах боломжгүй байна';
+            }
+        };
+    </script>
+</body>
+</html>

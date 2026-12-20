@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="img/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Холбоо барих | Тэмүүжин кофе шоп</title>
+        <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+    <style>
+        nav h1 a{
+        font-family: 'Lobster', cursive;
+        font-size: 36px;
+        margin-left: 0;
+    }
+    h1{
+        font-size: 50px;
+        margin-left: 180px;
+    }
+    nav{
+        margin-left:20px;
+        text-decoration: none;
+        text-align: right;
+        margin-right: 200px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    nav a{
+        text-decoration: none;
+        margin-left:20px;
+        color: rgb(102, 67, 22);
+        font-size: 22px;
+
+    }
+    nav ul{
+        list-style: none;
+    }
+    a:hover{
+        color:rgb(191, 115, 22)
+    }
+    hr{
+        color:burlywood;
+        margin-top: 5px;
+        margin-left: 160px;
+        margin-right: 180px;
+        height: 1px;
+    }
+    
+    body{
+        background-color: rgb(244, 240, 235);
+    }
+
+
+
+     .tod{
+        margin-left: 180px;
+        font-size: 40px;
+        font-family: bold;
+    }
+    .engiin{
+        font-size: 40px;
+        font-family: italic;
+        color: rgb(78, 23, 23);
+    }
+    .jijeg{
+        font-style: italic;
+        color: rgb(78, 23, 23);
+        font-size: 20PX;
+        margin-left: 180px;
+    }
+    .garchig{
+        margin-left: 180px;
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .zergtse{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        margin: 40px 180px 0 180px;
+        max-width: 760px;
+    }
+    .box{
+        background-color: rgb(250, 233, 218);
+        border: 2px solid rgb(249, 226, 205);
+        border-radius: 20px;
+        padding: 20px 25px;
+        color: rgb(78, 23, 23);
+        transition: background-color .2s, transform .2s, box-shadow .2s;
+    }
+    .box:hover{
+        background-color: whitesmoke;
+        transform: translateY(-4px);
+        box-shadow: 0 8px 18px rgba(102, 67, 22, 0.15);
+    }
+    .box .johonzuun{
+        margin: 0;
+    }
+    .box .johonzuun:first-child{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: rgb(115, 33, 33);
+        font-size: 15px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+    .box .johonzuun:last-child{
+        margin-top: 14px;
+        font-size: 20px;
+    }
+    .box svg, .box img{
+        width: 22px;
+        height: 22px;
+        fill: rgb(115, 33, 33);
+    }
+    .zahialga{
+        margin: 40px 180px 0 180px;
+        font-style: italic;
+        color: rgb(78, 23, 23);
+        font-size: 18px;
+        font-weight: normal;
+    }
+        .box a {
+            color: inherit;
+        }
+    </style>
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+     <nav class="mnu">
+        <h1 style="color: rgb(102, 67, 22); "><a href="index.html"><img src="img/logo2.png" alt="Тэмүүжин кофе шоп"></a></h1>
+        <ul>
+            <li>
+                <a href="menu.html">Меню</a>
+                <a href="zahialga.html">Захиалга</a>
+                <a href="bairshil.html">Байршил</a>
+                <a href="berend.html">Брэнд</a>
+                <a href="holboo-barih.html">Холбоо барих</a>
+                <a href="indez.html">Нэвтрэх</a>
+            </li>
+        </ul>
+    </nav>
+    <hr>
+    <span class="tod">Бидэнтэй </span><span class="engiin">холбогдох</span>
+    <p class="jijeg">Асуулт, санал хүсэлт, хамтын ажиллагааны саналаа бидэнтэй <br>хуваалцаарай. Бид таны санал бүрийг сонсоход үргэлж нээлттэй.</p>
+    <div class="zergtse">
+        <div class="box">
+            <p class="johonzuun"><img src="img/phone-call.png" alt="Утас">УТАС</p>
+            <p class="johonzuun">85568596</p>
+        </div>
+        <div class="box">
+            <p class="johonzuun"><img src="img/mail.png" alt="Имэйл">ИМЭЙЛ</p>
+            <p class="johonzuun"><a href="mailto:info@example.com">info@example.com</a></p>
+        </div>
+        <div class="box">
+            <p class="johonzuun"><img src="img/facebook-app-symbol.png" alt="Facebook">СОШИАЛ</p>
+            <p class="johonzuun"><a href="https://www.facebook.com/" target="_blank">Facebook</a></p>
+        </div>
+        <div class="box">
+            <p class="johonzuun"><img src="img/black-placeholder-variant.png" alt="Хаяг">ТӨВ ОФФИС</p>
+            <p class="johonzuun">Мандах их сургууль</p>
+        </div>
+    </div>
+    <h4 class="zahialga">Захиалга болон мэдээлэл авах бол манай сошиал хуудсаар холбогдоорой.</h4>
+    <div style="height: 100px;"></div>
+    <script src="script.js"></script>
+</body>
+</html>

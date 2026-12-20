@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <link rel="icon" href="img/favicon.svg">
+    <title>Захиалга | Тэмүүжин кофе шоп</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <style>
+    body{
+        background-color: rgb(244, 240, 235);
+    }
+    h1{
+        font-size: 50px;
+        margin-left: 180px;
+    }
+    nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: right;
+        margin-left: 20px;
+        margin-right: 200px;
+    }
+    nav ul{
+        list-style: none;
+    }
+    nav a{
+        text-decoration: none;
+        margin-left: 20px;
+        color: rgb(102, 67, 22);
+        font-size: 22px;
+    }
+    nav h1 a{
+        font-family: 'Lobster', cursive;
+        font-size: 36px;
+        margin-left: 0;
+    }
+    a:hover{
+        color: rgb(191, 115, 22);
+    }
+    hr{
+        color: burlywood;
+        height: 1px;
+        margin-top: 5px;
+        margin-left: 160px; 
+        margin-right: 180px;
+    }
+    h2{ text-align: center; color: rgb(78, 23, 23); font-family: 'Lobster', cursive; font-size: 42px; margin: 20px 0; }
+    .zahialga{ display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; max-width: 1100px; margin: 0 auto 30px; padding: 0 16px; color: rgb(78, 23, 23); }
+    .jagsaalt{ flex: 3 1 420px; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
+    .card{ background: white; border-radius: 20px; padding: 14px; text-align: center; }
+    .card img{ width: 100%; height: 130px; object-fit: contain; background: rgb(228, 211, 190); border-radius: 14px; }
+    .card h3{ margin: 10px 0 4px; font-size: 17px; }
+    .card p{ margin: 0 0 10px; font-weight: bold; color: rgb(191, 115, 22); }
+    button{ font: inherit; cursor: pointer; border: none; border-radius: 20px; padding: 8px 18px; background: rgb(249, 226, 205); color: rgb(78, 23, 23); }
+    button:hover{ background: rgb(236, 196, 160); }
+    .sags{ flex: 1 1 280px; background: white; border-radius: 24px; padding: 22px; box-shadow: 0 12px 30px rgba(102, 67, 22, 0.15); }
+    .sags h3{ margin: 0 0 12px; }
+    .mor{ display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .mor span:first-child{ flex: 1; }
+    .mor button{ width: 32px; height: 32px; padding: 0; }
+    .niit{ display: flex; justify-content: space-between; border-top: 2px solid rgb(249, 226, 205); padding-top: 12px; font-size: 20px; font-weight: bold; }
+    #zahialah{ width: 100%; margin-top: 12px; background: rgb(102, 67, 22); color: white; }
+    </style>
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <nav>
+        <h1><a href="index.html"><img src="img/logo2.png" alt="Тэмүүжин кофе шоп"></a></h1>
+        <ul>
+            <li>
+                <a href="menu.html">Меню</a>
+                <a href="zahialga.html">Захиалга</a>
+                <a href="bairshil.html">Байршил</a>
+                <a href="berend.html">Брэнд</a>
+                <a href="holboo-barih.html">Холбоо барих</a>
+                <a href="indez.html">Нэвтрэх</a>
+            </li>
+        </ul>
+    </nav>
+    <hr>
+        <h2>Захиалга</h2>
+    <div class="zahialga">
+        <div class="jagsaalt">
+            <div class="card">
+                <img src="img/1.png" alt="Американо">
+                <h3>Американо</h3>
+                <p>₮9500</p>
+                <button type="button" data-ner="Американо" data-une="9500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/2.png" alt="Капучино">
+                <h3>Капучино</h3>
+                <p>₮9500</p>
+                <button type="button" data-ner="Капучино" data-une="9500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/3.png" alt="Латте">
+                <h3>Латте</h3>
+                <p>₮9500</p>
+                <button type="button" data-ner="Латте" data-une="9500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/mocha.png" alt="Мокка">
+                <h3>Мокка</h3>
+                <p>₮9500</p>
+                <button type="button" data-ner="Мокка" data-une="9500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/flat-white.png" alt="Флат уайт">
+                <h3>Флат уайт</h3>
+                <p>₮9500</p>
+                <button type="button" data-ner="Флат уайт" data-une="9500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/caramel-macchiato.png" alt="Карамель макиато">
+                <h3>Карамель макиато</h3>
+                <p>₮9500</p>
+                <button type="button" data-ner="Карамель макиато" data-une="9500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/tea_PNG98911.png" alt="Лимонтой цай">
+                <h3>Лимонтой цай</h3>
+                <p>₮3500</p>
+                <button type="button" data-ner="Лимонтой цай" data-une="3500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/nogoon tsai.png" alt="Ногоон цай">
+                <h3>Ногоон цай</h3>
+                <p>₮3500</p>
+                <button type="button" data-ner="Ногоон цай" data-une="3500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/guzeltsgen.png" alt="Гүзээлзгэнийн цай">
+                <h3>Гүзээлзгэнийн цай</h3>
+                <p>₮3500</p>
+                <button type="button" data-ner="Гүзээлзгэнийн цай" data-une="3500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/tsis-cut.png" alt="Чийзкейк">
+                <h3>Чийзкейк</h3>
+                <p>₮6500</p>
+                <button type="button" data-ner="Чийзкейк" data-une="6500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/shaklad-cut.png" alt="Шоколадтай бялуу">
+                <h3>Шоколадтай бялуу</h3>
+                <p>₮6500</p>
+                <button type="button" data-ner="Шоколадтай бялуу" data-une="6500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/guzeltsgentecake-cut.png" alt="Гүзээлзгэнэтэй бялуу">
+                <h3>Гүзээлзгэнэтэй бялуу</h3>
+                <p>₮6500</p>
+                <button type="button" data-ner="Гүзээлзгэнэтэй бялуу" data-une="6500">Сагсанд нэмэх</button>
+            </div>
+            <div class="card">
+                <img src="img/aygan biluu-cut.png" alt="Аяган бялуу">
+                <h3>Аяган бялуу</h3>
+                <p>₮6500</p>
+                <button type="button" data-ner="Аяган бялуу" data-une="6500">Сагсанд нэмэх</button>
+            </div>
+        </div>
+        <aside class="sags">
+            <h3>Таны сагс</h3>
+            <div id="morud"></div>
+            <div class="niit"><span>Нийт</span><span id="niit">₮0</span></div>
+            <button type="button" id="zahialah">Захиалах</button>
+            <p id="medegdel" role="status"></p>
+        </aside>
+    </div>
+    <script>
+        // Сагс: бүтээгдэхүүний нэр -> тоо
+        var sags = JSON.parse(localStorage.getItem('too') || '{}');
+        var une = {};  // нэр -> үнэ
+        var dun = 0;
+
+        // "Сагсанд нэмэх" товчнууд
+        document.querySelectorAll('[data-ner]').forEach(function (tovch) {
+            une[tovch.dataset.ner] = Number(tovch.dataset.une);
+            tovch.onclick = function () { nemeh(tovch.dataset.ner, 1); };
+        });
+
+        // Тоог нэмэх (1) эсвэл хасах (-1)
+        function nemeh(ner, too) {
+            sags[ner] = (sags[ner] || 0) + too;
+            if (sags[ner] == 0) delete sags[ner];
+            medegdel.textContent = '';
+            zurah();
+        }
+
+        // Сагсыг дэлгэцэнд харуулах
+        function zurah() {
+            var html = '';
+            dun = 0;
+            for (var ner in sags) {
+                dun = dun + une[ner] * sags[ner];
+                html += `<div class="mor">
+                    <span>${ner}</span>
+                    <button onclick="nemeh('${ner}', -1)">−</button>
+                    <b>${sags[ner]}</b>
+                    <button onclick="nemeh('${ner}', 1)">+</button>
+                </div>`;
+            }
+            morud.innerHTML = html || 'Сагс хоосон байна';
+            niit.textContent = '₮' + dun;
+            localStorage.setItem('too', JSON.stringify(sags));
+        }
+
+        zahialah.onclick = function () {
+            if (dun == 0) {
+                medegdel.textContent = 'Эхлээд бүтээгдэхүүн сонгоно уу';
+                return;
+            }
+            // Захиалгын дугаар: 1, 2, 3, 4 ...
+            var dugaar = Number(localStorage.getItem('dugaar') || 0) + 1;
+            localStorage.setItem('dugaar', dugaar);
+            medegdel.textContent = 'Баярлалаа! Захиалгын дугаар: ' + dugaar + '. Нийт ₮' + dun + '.';
+            sags = {};
+            zurah();
+        };
+
+        zurah();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

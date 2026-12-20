@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <link rel="icon" href="img/favicon.svg">
+       <title>Тэмүүжин кофе шоп | Нүүр</title>
+  <meta name="description" content="Тэмүүжин кофе шоп: шинэхэн бэлтгэсэн кофе, жимсний цай, бялуу. Меню, захиалга, салбаруудын байршил.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <style>
+    nav h1 a{
+        font-family: 'Lobster', cursive;
+        font-size: 36px;
+        margin-left: 0;
+    }
+    nav{
+        margin-left:20px;
+        text-decoration: none;
+        text-align: right;
+        margin-right: 200px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    nav a{
+        text-decoration: none;
+        margin-left:20px;
+        color: rgb(102, 67, 22);
+        font-size: 22px;
+
+    }
+    nav ul{
+        list-style: none;
+    }
+    a:hover{
+        color:rgb(191, 115, 22)
+    }
+    hr{
+        color:burlywood;
+        margin-top: 5px;
+        margin-left: 160px;
+        margin-right: var(--zai);
+        height: 1px;
+    }
+    
+    body{
+        background-color: rgb(244, 240, 235);
+    }
+    h1{
+        color:black;
+        font-size: 50px;
+        margin-left: var(--zai);
+        font-style:'time new roman';
+    }
+    h2{
+        color: rgb(65, 50, 50);
+        font-size: 45px;
+        margin-left: var(--zai);
+        margin-top: -40px;
+        font-style: italic;
+
+    }
+    div p{
+        margin-left: var(--zai);
+        margin-top: -15px;
+        font-style: italic;
+        color: rgb(78, 23, 23);
+        font-size: 20px;
+    }
+    .zurguud{
+        position: relative;
+        flex-shrink: 0;
+        margin: 30px var(--zai) 0 30px;
+    }
+    .btn ~ p{
+        margin-top: 25px;
+    }
+    @media (max-width: 1100px){
+        .zurguud {
+            margin: 10px var(--zai) 40px;
+        }
+        .heseg p {
+            margin-right: var(--zai);
+        }
+        .zurguud .zurag2 {
+            left: 12px;
+            bottom: 12px;
+        }
+    }
+    .heseg > div:first-child {
+        flex: 1 1 440px;
+        min-width: 0;
+    }
+    .heseg{
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+    .zurag1{
+        display: block;
+        width: min(400px, 40vw);
+        aspect-ratio: 1;
+        height: auto;
+        border-radius: 30px 30px 30px 30px;
+    }
+    .zurag2{
+        position: absolute;
+        left: -30px;
+        bottom: -30px;
+        height: 140px;
+        width:140px;
+        border: 5px solid white;
+        border-radius: 20px 20px 20px 20px;
+    }
+    .btn{
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 30px;
+        font-size: 16px;
+        text-decoration: none;
+        border: 2px solid rgb(78, 23, 23);
+        border-radius: 30px;
+        transition: 0.3s;
+    }
+    .btn1{
+        margin-left: var(--zai);
+        color: white;
+        background-color: rgb(78, 23, 23);
+    }
+    .btn1:hover{
+        color: white;
+        background-color: rgb(102, 67, 22);
+    }
+    .btn2{
+        margin-left: 15px;
+        color: rgb(78, 23, 23);
+        background-color: white;
+    }
+    .btn2:hover{
+        color: rgb(78, 23, 23);
+        background-color: rgb(233, 220, 205);
+    }
+    p{
+        margin-left: var(--zai);
+        margin-top:25px;
+        font-style: italic;
+        color: rgb(78, 23, 23);
+        font-size: 20PX;
+    }
+    .d1{
+        height: 150px;
+        width: 150px;
+    }
+    .tom{
+        color:rgb(54, 21, 21);
+        font-size: 50px;
+        margin-left: 0;
+        font-family: 'Playfair Display', serif;
+        font-variant-numeric: lining-nums;
+    }
+    .jijig{
+        margin-left: 0;
+        margin-top: -40px;
+        color: rgb(78, 23, 23);
+    }
+    .d2{
+        display: flex;
+        gap: 10px;
+        margin-left: var(--zai);
+    }
+     
+        h2.gol, h2.garchig, h2.engiin {
+            margin: .67em 0 .67em var(--zai);
+        }
+    h2.gol {
+        color: black;
+        font-size: 50px;
+        font-style: normal;
+    }
+    </style>
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <nav class="mnu">
+        <h1 style="color: rgb(102, 67, 22); "><a href="index.html"><img src="img/logo2.png" alt="Тэмүүжин кофе шоп"></a></h1>
+        <ul>
+            <li>
+                <a href="menu.html">Меню</a>
+                <a href="zahialga.html">Захиалга</a>
+                <a href="bairshil.html">Байршил</a>
+                <a href="berend.html">Брэнд</a>
+                <a href="holboo-barih.html">Холбоо барих</a>
+                <a href="indez.html">Нэвтрэх</a>
+            </li>
+        </ul>
+    </nav>
+    <hr>
+    <div class="heseg">
+    <div>
+        <h2 class="gol">Сайн кофе,</h2>
+        <h2>нандин мөч</h2>
+        <p>Тухлан суун, шинэхэн бэлтгэсэн кофе, амтат нарийн боов таныг угтана. 
+        Зочлох бүрдээ гэртээ байгаа мэт дулаан,  тав тухтай мэдрэмжийг мэдрээрэй.</p>
+        <a href="menu.html" class="btn btn1">Меню үзэх</a>
+        <a href="bairshil.html" class="btn btn2">Кафегаа олох</a>
+        <p>Өдөр бүр шинэхэн үрээр бэлтгэсэн кофе, гар хийцийн  амттанаа тухтай орчинд хүргэж байна.
+        Найзуудтайгаа  уулзах, ажиллах эсвэл түр амсхийхэд таатай булан.</p>
+        <div class="d2">
+         <div class="d1">
+            <h3 class="tom">11</h3>
+            <h6 class="jijig">Салбар: өдөр ирэх тусам өргөжин тэлсээр</h6>
+         </div>
+         <div class="d1">
+            <h3 class="tom">100%</h3>
+            <h6 class="jijig">Удаан хууралтын аргаар боловсруулсан боргол</h6>
+         </div>
+         <div class="d1">
+            <h3 class="tom">07:00</h3>
+            <h6 class="jijig">Өдөр бүр үүд хаалга нээлттэй</h6>
+        </div>
+    </div>
+    </div>
+        <span class="zurguud">
+            <img src="img/cafe.jpg" class="zurag1" alt="Кофе шопын дотор тал">
+            <img src="img/coffee.jpg"  class="zurag2" alt="Аяга кофе">
+        </span>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
